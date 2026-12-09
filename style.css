@@ -198,3 +198,5 @@ footer { background: #071226; color: #64748b; font-size: 14px; padding: 22px 0; 
   .flow-shot { height: auto; padding: 22px 14px; }
   .flow li { min-width: 200px; }
 }
+.contact .mail { margin-top: 22px; font-size: 17px; }
+.contact .mail a { color: #5eead4; }
