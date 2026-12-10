@@ -200,3 +200,15 @@ footer { background: #071226; color: #64748b; font-size: 14px; padding: 22px 0; 
 }
 .contact .mail { margin-top: 22px; font-size: 17px; }
 .contact .mail a { color: #5eead4; }
+
+/* Portrait */
+.hero-top { display: grid; grid-template-columns: 1fr auto; gap: 48px; align-items: center; }
+.portrait {
+  width: 240px; height: 240px; border-radius: 50%; object-fit: cover;
+  border: 4px solid var(--accent); padding: 5px; background: rgba(255,255,255,0.06);
+  box-shadow: 0 18px 44px rgba(0, 0, 0, 0.35);
+}
+@media (max-width: 860px) {
+  .hero-top { grid-template-columns: 1fr; gap: 28px; }
+  .portrait { order: -1; width: 150px; height: 150px; }
+}
