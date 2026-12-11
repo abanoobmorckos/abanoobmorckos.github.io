@@ -88,7 +88,7 @@
         <h2><span>03</span> Projects</h2>
         <div class="projects">
 
-          <article class="card">
+          <article class="card c-teal">
             <a class="shot" href="https://github.com/abanoobmorckos/Olist-Ecommerce-Analysis"><img src="images/olist-delay-vs-review.png" alt="Review scores of on-time and late orders"></a>
             <div class="card-body">
               <p class="kind">SQL · E-commerce</p>
@@ -103,7 +103,7 @@
             </div>
           </article>
 
-          <article class="card">
+          <article class="card c-indigo">
             <a class="shot" href="https://github.com/abanoobmorckos/Telco-Churn-Analysis"><img src="images/telco-churn-by-contract.png" alt="Churn rate by contract type"></a>
             <div class="card-body">
               <p class="kind">Statistics · Machine learning</p>
@@ -118,7 +118,7 @@
             </div>
           </article>
 
-          <article class="card">
+          <article class="card c-amber">
             <a class="shot" href="https://github.com/abanoobmorckos/Job-Market-Analysis"><img src="images/jobmarket-markets.png" alt="Data and AI postings open to Egypt, Cyprus and the UAE"></a>
             <div class="card-body">
               <p class="kind">SQL · Market research</p>
@@ -133,7 +133,7 @@
             </div>
           </article>
 
-          <article class="card">
+          <article class="card c-sky">
             <div class="shot flow-shot" aria-label="Pipeline diagram">
               <ol class="flow">
                 <li>Job APIs + email alerts</li>
@@ -155,12 +155,35 @@
               <a class="more" href="https://github.com/abanoobmorckos/AI-Job-Hunter">View code →</a>
             </div>
           </article>
+          <article class="card c-purple wide">
+            <div class="shot bars-shot" role="img" aria-label="Test accuracy of five models: MobileNetV2 92.1%, DenseNet121 89.9%, CNN baseline 86.1%, ResNet50 67.1%, EfficientNetB0 41.3%">
+              <p class="bars-title">Test accuracy, 1,311 MRI scans</p>
+              <ul class="bars">
+                <li class="best"><span>MobileNetV2</span><i style="width:92.1%"></i><b>92.1%</b></li>
+                <li><span>DenseNet121</span><i style="width:89.9%"></i><b>89.9%</b></li>
+                <li><span>CNN baseline</span><i style="width:86.1%"></i><b>86.1%</b></li>
+                <li><span>ResNet50</span><i style="width:67.1%"></i><b>67.1%</b></li>
+                <li><span>EfficientNetB0</span><i style="width:41.3%"></i><b>41.3%</b></li>
+              </ul>
+              <p class="bars-note">ResNet50 ran for one epoch only, and EfficientNetB0 likely got wrongly scaled inputs.</p>
+            </div>
+            <div class="card-body">
+              <p class="kind">Deep learning · Computer vision</p>
+              <h3>Brain Tumor MRI Classification</h3>
+              <p class="problem">Can transfer learning tell glioma, meningioma, pituitary tumors and healthy scans apart? I compared five models on 7,023 MRI images.</p>
+              <ul class="findings">
+                <li>Fine-tuned MobileNetV2 reached <b>92.1%</b> test accuracy, ahead of DenseNet121 (<b>89.9%</b>) and a CNN baseline (<b>86.1%</b>).</li>
+                <li>Live Streamlit app that shows the probability of each class. The demo uses the checkpoint saved before fine-tuning. A learning project, not for diagnosis.</li>
+              </ul>
+              <p class="tags"><span>TensorFlow</span><span>Keras</span><span>Transfer learning</span><span>MobileNetV2</span><span>Streamlit</span></p>
+              <p class="links"><a class="more" href="https://brain-tumor-mri-classification-eet9njtaenis2sl4pguuux.streamlit.app/">Try the live demo →</a><a class="more" href="https://github.com/abanoobmorckos/Brain-Tumor-MRI-Classification">View code →</a></p>
+            </div>
+          </article>
         </div>
 
         <div class="earlier">
           <h3>Earlier ML projects</h3>
           <ul>
-            <li><a href="https://github.com/abanoobmorckos/Brain-Tumor-MRI-Classification">Brain Tumor MRI Classification</a><span>4 transfer-learning models, 4 MRI classes · <a href="https://brain-tumor-mri-classification-eet9njtaenis2sl4pguuux.streamlit.app/">live demo</a></span></li>
             <li>Face Mask &amp; Emotion Detection<span>CNNs and transfer learning</span></li>
             <li>Car License Plate Detection<span>Computer vision</span></li>
             <li>NLP Sentiment Analysis<span>RNN and LSTM models</span></li>
