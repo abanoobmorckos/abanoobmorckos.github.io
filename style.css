@@ -157,6 +157,7 @@ h1, h2, h3 { color: var(--ink); line-height: 1.2; margin: 0; }
   font-weight: 600; color: var(--ink); font-size: 15px; line-height: 1.4;
 }
 .earlier li span { display: block; font-weight: 400; color: var(--muted); font-size: 14px; margin-top: 4px; }
+.earlier li span a { color: var(--accent-dark); font-weight: 600; }
 
 /* Skills */
 .skill-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
